@@ -2,7 +2,7 @@
 
 A free, no-nonsense cheat sheet of cover specifications for the main self-publishing platforms: Amazon KDP, IngramSpark, Apple Books and the other ebook stores. Bookmark it before you upload, because a wrong cover size is one of the most common reasons a book gets stuck in review.
 
-Maintained by **[Rocking Book Covers](https://www.rockingbookcovers.com)**, a book cover design studio for self-publishing authors with 11 years of experience and 3,000+ exclusive premade covers.
+Maintained by **[Rocking Book Covers](https://www.rockingbookcovers.com)**, a book cover design studio for self-publishing authors with 13+ years of design experience and 2,000+ covers sold.
 
 > Platforms update their requirements from time to time. Every figure here comes from the platforms' own help pages, but always check your final file against the official cover calculator or template before you upload. Spotted something out of date? Open a discussion.
 
